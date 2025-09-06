@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which word in this sentence is an interjection? <br>\"Wow! That fireworks show was amazing!\"",
+    "options": ["That", "Wow", "amazing"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which word in this sentence is an interjection? <br>\"Ouch! I stubbed my toe on the chair.\"",
+    "options": ["Ouch", "stubbed", "chair"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Which interjection shows happiness?",
+    "options": ["Alas", "Hurray", "Ouch"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which interjection shows disappointment?",
+    "options": ["Yippee", "Wow", "Alas"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which interjection shows relief?",
+    "options": ["Phew", "Ouch", "Hey"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "______! I finally finished my homework!",
+    "options": ["Ew", "Hurray", "Shh"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "______! That hot soup burned my tongue!",
+    "options": ["Ouch", "Well", "Ahem"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "______! Please don’t shout in the library.",
+    "options": ["Yippee", "Shh", "Wow"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "______! You scared me when you jumped out!",
+    "options": ["Ahem", "Ouch", "Ah"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "______! I can’t believe I forgot my lunch again!",
+    "options": ["Oh dear", "Hey", "Eureka"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Which interjection does not show pain?",
+    "options": ["Ouch", "Ew", "Alas"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which interjection does not show excitement?",
+    "options": ["Hurray", "Yippee", "Uh"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "What emotion does \"Alas\" express?",
+    "options": ["Surprise", "Sadness", "Fear"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "What emotion does \"Yippee!\" express?",
+    "options": ["Anger", "Happiness", "Pain"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Which interjection means \"Be quiet\"?",
+    "options": ["Shh", "Hey", "Phew"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "______! This milk smells funny - I think it's spoiled!",
+    "options": ["Ew", "Yippee", "Alas"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "______! I think I left my lunchbox on the bus.",
+    "options": ["Hurray", "Oh dear", "Yippee"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "______! I can't believe how tall that sunflower grew!",
+    "options": ["Ahem", "Uh", "Wow"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "______! I finished cleaning my very messy room!",
+    "options": ["Ew", "Phew", "Hey"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "______! I stepped on a sharp Lego brick!",
+    "options": ["Hurray", "Ouch", "Well"],
+    "correct": 1
+  }
+]
